@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM - Página Interativa</title>
+</head>
+<body>
+
+    <h2>Contador</h2>
+    <button id="botao Mais">+</button>
+    <button id="botao Menos">-</button>
+    <p>Valor: <span id="contador">0</span></p>
+
+    <h2>Digite um texto</h2>
+    <input type="text" id="inputTexto" placeholder="Digite algo e pressione Enter">
+    <p>Caracteres (sem espaço): <span id="contadorCaracteres">0</span></p>
+
+    <div id="areaTexto"></div>
+
+    <h2>Adicionar lista</h2>
+    <select id="tipoLista">
+        <option value="ul">Lista não ordenada</option>
+        <option value="ol">Lista ordenada</option>
+    </select>
+    <button id="botao Lista">Adicionar Lista</button>
+
+    <div id="areaLista"></div>
+
+    <br><br>
+    <button id="reset">Resetar tudo</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
